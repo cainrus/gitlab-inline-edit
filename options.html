@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>GitLab MR inline edit: agent channel</title>
+  <style>
+    body { font: 14px/1.4 system-ui, sans-serif; margin: 24px; max-width: 640px; }
+    label { display: block; margin: 12px 0 4px; font-weight: 600; }
+    input { width: 100%; padding: 4px 6px; font: inherit; }
+    button { margin: 12px 8px 0 0; padding: 4px 12px; font: inherit; }
+    pre { background: #f4f4f4; padding: 8px; white-space: pre-wrap; }
+    .hint { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Agent channel</h1>
+  <p class="hint">Inline edits stream to a local intake on 127.0.0.1 that has the MR's inline review open.
+    Pair once: ask the intake for a pairing code, enter it here, then press <b>Pair</b> within two minutes.
+    One try per code. The token is kept in this extension only.</p>
+  <label for="ports">Intake ports</label>
+  <input id="ports" value="49190, 49191">
+  <label for="code">Pairing code</label>
+  <input id="code" placeholder="ABCD-EFGH" autocomplete="off" spellcheck="false">
+  <button id="pair">Pair</button>
+  <button id="check">Check</button>
+  <button id="forget">Forget token</button>
+  <pre id="status">…</pre>
+  <script src="options.js"></script>
+</body>
+</html>

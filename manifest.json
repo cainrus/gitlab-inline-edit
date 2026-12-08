@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "GitLab MR inline edit",
+  "version": "0.5.0",
+  "description": "Edit new-side lines right in the MR diff, stream the edits to a local agent, or commit them to the source branch.",
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["storage", "scripting", "activeTab"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "action": { "default_title": "GitLab MR inline edit: click to enable on this site" },
+  "options_ui": { "page": "options.html", "open_in_tab": true }
+}
